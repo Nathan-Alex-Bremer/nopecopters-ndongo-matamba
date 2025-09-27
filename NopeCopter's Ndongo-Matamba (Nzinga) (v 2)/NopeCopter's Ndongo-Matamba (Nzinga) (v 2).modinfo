@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="0d9657b4-2571-4d9a-ad1e-f79ced7e7b47" version="2">
+  <Properties>
+    <Name>NopeCopter's Ndongo-Matamba (Nzinga)</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Adds the Kingdom of Ndongo and Matamba under Queen Ana Nzinga!</Teaser>
+    <Description>Adds the Kingdom of Ndongo and Matamba under Queen Ana Nzinga!</Description>
+    <Authors>NopeCopter</Authors>
+    <SpecialThanks>Arilasqueto, TopHatPaladin, JFD, Orangechrisy, Francesca, Coiot</SpecialThanks>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="B99BFC84AF144FBAB85B6D942516D8FB" import="1">Art/Graphics/Nevonda/Nevonda.dds</File>
+    <File md5="1D67BE9A712F8917AA612783AF7E1C8E" import="1">Art/Graphics/Nevonda/Nevonda.fxsxml</File>
+    <File md5="5B7A1C4C14A107DA9D570B33193E0584" import="1">Art/Graphics/Nevonda/Nevonda.gr2</File>
+    <File md5="274C5B4AB8B6C2EA5515531D828EEEC0" import="1">Art/Graphics/Nevonda/sv_Nevonda.dds</File>
+    <File md5="DC3B4E092D8EFAC1CA8A90D32AD7040B" import="1">Art/Graphics/Pombo/EthiopiaSpearman.dds</File>
+    <File md5="35A70C4E21BF8B0E88CFCD85BA8EE747" import="1">Art/Graphics/Pombo/EthiopiaSpearman.fbx</File>
+    <File md5="C256716200301D1EB3D4CEC26B92A275" import="1">Art/Graphics/Pombo/EthiopiaSpearman.fxsxml</File>
+    <File md5="E5D78C453655C7C33E510372EBED2656" import="1">Art/Graphics/Pombo/EthiopiaSpearman.gr2</File>
+    <File md5="3BBB17018C0693F51BB80D900F3DBD16" import="1">Art/Graphics/Pombo/EthiopiaSpearman_sref.dds</File>
+    <File md5="CEDEE1A0AAA63F1EA44A0F720EB05C12" import="1">Art/Graphics/Pombo/EthiopiaSpearman_Template.blend</File>
+    <File md5="B7295CD30ECE7A55953E59E3C920DF46" import="1">Art/Graphics/Pombo/sv_Pombo_Kongo_Mod.dds</File>
+    <File md5="A89341AE1417365894F430F2F3AFA085" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_128.dds</File>
+    <File md5="9E9DD65FFFA1542AAF29E75B7386A184" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_16.dds</File>
+    <File md5="DAB03530485EDDB45CDE63EABE17DDFC" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_24.dds</File>
+    <File md5="DD52B3E8D71F4EC81E1B8EA971610438" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_32.dds</File>
+    <File md5="2F451C32F0A245AF72843B1FED7CFA05" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_45.dds</File>
+    <File md5="A3DD1BF3F72684CED1A93DDADB7D770D" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_48.dds</File>
+    <File md5="D700282CE124FD4CA883AC916E3A8A48" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_64.dds</File>
+    <File md5="C2288BF7551020B67C270FBA99FC8195" import="1">Art/Icons/NC_Ndongo_AlphaAtlas_80.dds</File>
+    <File md5="52BE7045EE8F7BA444E14D24F3262817" import="1">Art/Icons/NC_Ndongo_IconAtlas128.dds</File>
+    <File md5="C99233C0DEE0ECDD74BA5CBE3A4EE368" import="1">Art/Icons/NC_Ndongo_IconAtlas214.dds</File>
+    <File md5="C687891252BE394D1F8C26FE406BE90B" import="1">Art/Icons/NC_Ndongo_IconAtlas256.dds</File>
+    <File md5="821C2737C1E54AB5BE89182303463899" import="1">Art/Icons/NC_Ndongo_IconAtlas32.dds</File>
+    <File md5="C4DBCA88D3BE58D869660CC3850AE0CE" import="1">Art/Icons/NC_Ndongo_IconAtlas45.dds</File>
+    <File md5="AB87BFB07B8ED86CD2C7CA1BDFBF27F2" import="1">Art/Icons/NC_Ndongo_IconAtlas64.dds</File>
+    <File md5="8F76AF40F2DEFAB5DB6042B952AFC609" import="1">Art/Icons/NC_Ndongo_IconAtlas80.dds</File>
+    <File md5="1D0DA351C4D3421CCA586EFC34D834AF" import="1">Art/Icons/PomboAlphaAtlas.dds</File>
+    <File md5="21CDCEED7D81983A502F1C20ED00BC57" import="1">Art/Icons/Tomatekh_PromotionAtlas_256.dds</File>
+    <File md5="4515CFD32CBCA5FD9B31BA7E74BDF85D" import="1">Art/Icons/Tomatekh_PromotionAtlas_32.dds</File>
+    <File md5="2D64910169FF17FBFD6D2CFAAAADE518" import="1">Art/Icons/Tomatekh_PromotionAtlas_45.dds</File>
+    <File md5="D2E665F6B269588CF10F19FE789271C9" import="1">Art/Icons/Tomatekh_PromotionAtlas_64.dds</File>
+    <File md5="56993E41B04518A75E8406E59155E89B" import="1">Art/Leaderscene/Ndongo_Leader_Scene_Mod.xml</File>
+    <File md5="B082B50C9D3CDEB17A300732472D9801" import="1">Art/Leaderscene/Ndongo_Mod_Diplo.dds</File>
+    <File md5="7695C10C503864FCACA46A8BA158B278" import="1">Art/Maps/ndomgo.dds</File>
+    <File md5="7DDC5E80FC3217E2A11014DBC1000AFC" import="1">Art/Maps/Ndongo.dds</File>
+    <File md5="EFC04AF80298D50436FB9A875719D2F4" import="1">Audio/Themes/Nzinga_Peace.mp3</File>
+    <File md5="DF7DD83118400EE9FB975BD81C20D28E" import="1">Audio/Themes/Nzinga_War.mp3</File>
+    <File md5="F0243B1D805A23B3EC7D2C64640517E8" import="0">Core/Ndongo_ArtDefines.sql</File>
+    <File md5="1FC46F6C4E298703D116BABA4D82100E" import="0">Core/Ndongo_GameDefines.sql</File>
+    <File md5="281F00E98647B043F37FE03E4F243B0A" import="0">Core/Ndongo_GameText.xml</File>
+    <File md5="F3E7A9B54B7477F52DAF45370D4D96D4" import="0">Lua/NC_Ndongo_Functions.lua</File>
+    <File md5="5690A1B2ACA2729FD9D55156E232AB1A" import="1">Lua/Utilities/PlotIterators.lua</File>
+    <File md5="BE235F8898AC8A159CFDE1D68B37E6FC" import="1">Lua/Utilities/TSL/Nope_Kilombo_GlobalDefines.lua</File>
+    <File md5="2F759B787280D9455B52804E586CB71F" import="1">Lua/Utilities/TSL/Nope_Kilombo_TSLSerializerV3.lua</File>
+    <File md5="583E8614E91FA4C1F7ADC601E82A26B4" import="1">Lua/Utilities/TSL/TableSaverLoader016.lua</File>
+    <File md5="69FCADF0D2AE7C0C2CEC9D821AD41883" import="1">Lua/Utilities/TSL/TSLSerializerCoreV3.lua</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>Core/Ndongo_ArtDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Ndongo_GameDefines.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Ndongo_GameText.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="Lua/NC_Ndongo_Functions.lua">
+      <Name>Lua Functions</Name>
+      <Description>function deez nuts</Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

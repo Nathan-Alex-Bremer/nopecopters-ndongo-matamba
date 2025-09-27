@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 11/23/2013 1:27:25 PM -->
+<GameData>
+	<Language_en_US>
+		<!--MOD-->
+		<Row Tag="TXT_KEY_MOD_NC_NDONGO_DESCRIPTION">
+			<Text>NDONGO-MATAMBA (NZINGA)[NEWLINE][NEWLINE]UNIQUE TRAIT: GLORY OF THE NGOLA[NEWLINE][ICON_BULLET]Receive a copy of any foreign Missionary that begins within your borders. All Missionaries have +2 [ICON_MOVES] Movement within your borders and boost nearby city [ICON_PRODUCTION] Production when fully expended.[NEWLINE][NEWLINE]UNIQUE BUILDING: KULUMBIMBI (UNIVERSITY)[NEWLINE][ICON_BULLET]The Kulumbini is the unique University replacement for Kongo. Unlike the University, the Kulumbini does not require a Library in order to be constructed, instead granting one for free. It also increases the city's [ICON_PEACE] Faith when it is working Jungle tiles. The Kulumbini can also be constructed at any time so long as the founder of the city's religion has researched the Education Technology.[NEWLINE][NEWLINE]UNIQUE UNIT: NEVOND (MUSKETMAN)A[NEWLINE][ICON_BULLET]This unique Musketman replacement for the Kongo can only be trained in the [ICON_CAPITAL] Capital. It is weaker than the Musketman, but spawns with any Missionary that you receive a copy of from a foreign civilization. Nevonda are especially effective at getting an advantage over your enemies early, although they are less effective at going toe-to-toe with other Musketmen.</Text>
+		</Row>
+		<!--KONGO-->
+		<Replace Tag="TXT_KEY_CIV_TAL_NC_NDONGO_DESC">
+			<Text>Ndongo-Matamba</Text>
+		</Replace>
+		<Row Tag="TXT_KEY_CIV_NC_NDONGO_ADJECTIVE">
+			<Text>Ndongo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NC_NDONGO_DESC">
+			<Text>Ndongo-Matamba Empire</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NC_NDONGO_SHORT_DESC">
+			<Text>Ndongo-Matamba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NC_NDONGO_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NC_NDONGO_TEXT_1">
+			<Text>The Kingdom of Ndongo was a kingdom located in what is now north-western Angola, between the Lukala and Kwanza rivers. It was originally a vassal of the larger Kingdom of Kongo to the north, but it seems to have become independent around the year 1556, when the king requested military aid and a baptism from Portugal. Indeed, most information on the Kingdom of Ndongo comes from the Portuguese, who had a tumultuous relationship with Ndongo to say the least. Portugal and Ndongo fought multiple inconclusive wars scattered between periods of relative peace for their first 60 or so years in contact. This pattern was broken when the Portuguese allied with the Imbangala raiders to finally reach and sack Ndongo’s capital of Kabasa, forcing Ndongo to negotiate a peace treaty and accept Portuguese vassalage - work performed by the king’s sister, Nzinga Mbande.[NEWLINE][NEWLINE]However, this treaty never went through due to turmoil in Kongo to the north, and by the time the Portuguese returned to re-negotiate, Nzinga had taken the throne. Disputes over the return of captive slaves to Ndongo led to another outbreak of war, and after initial successes against Nzinga’s forces, the Portuguese installed a puppet ruler onto the throne of Ndongo and claimed the kingdom as a vassal.[NEWLINE][NEWLINE]From here, Ndongo proper remained a Portuguese vassal, with only one attempted revolt before its effective assimilation into Portugal. However, Nzinga herself managed to rally her few remaining forces, ally with the Kasanje band of Imbangala, and conquer the kingdom of Matamba to the east, making it her new base of operations. (Not much is known about Matamba before this point, unfortunately.) From here, through guerrilla tactics and an alliance with the Dutch and Kongo kingdoms, Nzinga was able to reconquer much of her former kingdom before her allies were forced out of the war and a stalemate was reached. Eventually, peace between Portugal and the Kingdom of Ndongo-Matamba was secured, allowing Nzinga to work on rebuilding her kingdom and selecting an heir.[NEWLINE][NEWLINE]After Nzinga’s death, however, Ndongo-Matamba immediately fell into civil war as Nzinga’s sister Kambu (aka Barbara, her appointed successor) and her husband Nzinga Mona (who held military power) fought over the rights to succession. Mona eventually won this conflict, only to later be ousted and killed by Kambu’s daughter Veronica. Veronica reconsolidated the kingdom, but despite being Christian, struggled to re-establish relations with Portugal. Throughout this entire period, in fact, Ndongo-Matamba and Portugal had still been warring, with neither able to make much headway. It was only during the reign of Ana II, Veronica’s successor, that a contingent of Portuguese soldiers (despite having suffered a major defeat) managed to seize the capital of Matamba and force Ndongo-Matamba to accept vassalage. This didn’t affect the kingdom’s relations with Portugal much, however, and despite a series of coups and revolts, Ndong-Matamba survived relatively intact until it was finally properly absorbed into Portuguese Angola in the early 20th century.</Text>
+		</Row>
+		<!--Cities-->
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_01">
+			<Text>Matamba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_02">
+			<Text>Danji</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_03">
+			<Text>Kavanga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_04">
+			<Text>Kabasa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_05">
+			<Text>Kindonga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_06">
+			<Text>Pungo Andongo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_07">
+			<Text>Cambambe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_08">
+			<Text>Angouleme</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_09">
+			<Text>Talandongo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_10">
+			<Text>Mapolo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_11">
+			<Text>Ngangela</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_12">
+			<Text>Katole</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_13">
+			<Text>Muxima</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_14">
+			<Text>Mbwila</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_15">
+			<Text>Palongona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_16">
+			<Text>Mapungo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_17">
+			<Text>Massangano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_18">
+			<Text>Camabatela</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_19">
+			<Text>Lucala</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_20">
+			<Text>Museke</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_21">
+			<Text>Kisama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_22">
+			<Text>Dembos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_23">
+			<Text>Bansan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_24">
+			<Text>Tunda</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_25">
+			<Text>Hari</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_26">
+			<Text>Hango</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_27">
+			<Text>Haku</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_28">
+			<Text>Kina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_29">
+			<Text>Malemba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_30">
+			<Text>Kisos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_31">
+			<Text>Lubolo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_32">
+			<Text>Wandu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_33">
+			<Text>Kasanje</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_34">
+			<Text>Ambaca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NC_NDONGO_35">
+			<Text>Luanda</Text>
+		</Row>
+		<!--Spies-->
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_0">
+			<Text>Funji</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_1">
+			<Text>Kambu</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_2">
+			<Text>Kengela</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_3">
+			<Text>Kia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_4">
+			<Text>Mbandi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_5">
+			<Text>Calisto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_6">
+			<Text>Mona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_7">
+			<Text>Francisco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_8">
+			<Text>Veronica</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_9">
+			<Text>Kasanje</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_10">
+			<Text>Mwongo</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NC_NDONGO_11">
+			<Text>Kasa</Text>
+		</Row>
+		<!--AFONSO I-->
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO">
+			<Text>Nzinga Mbande</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_NDONGO_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_NDONGO_TEXT_1">
+			<Text>Nzinga was born around 1583 to Kilombo kia Kasenda, future king of Ndongo, and Kengela ka Nkombe, his favored concubine. Not being a direct heir, she was free to receive all sorts of education without risk of a succession dispute - she was trained in combat, participated in legal and war councils, and was even taught to read and write Portuguese by missionaries who visited the kingdom. However, as she was growing into an adult, her kingdom was facing serious political issues, as the Portuguese and their Imbangala raider allies inflicted a series of crushing defeats on the kingdom with the ultimate goal of conquest. Nzinga’s brother Mbandi, who had her and her sisters sterilized to avoid a possible challenger to his throne, attempted to fight off the Portuguese with the help of his own Imbangala allies, but in the end his attempts were unsuccessful and he was forced to ask Nzinga for help in negotiating a treaty. Nzinga impressed the Portuguese governor with her insistence on wearing traditional African regalia to the negotiations (as opposed to the European regalia most African rulers of the region wore), as well as apparently using one of her own slaves as a chair to discuss with the governor on equal footing after she was provided with only a mat to sit on (a symbol for negotiating with a defeated ruler). In the end, Portugal and Ndongo agreed to peace and the return of Portuguese slaves in return for the removal of Portuguese forts in Ndongo (as well as undergoing a baptism). She did, however, refuse to pay tribute, insisting her people had not been defeated.[NEWLINE][NEWLINE]Unfortunately, this treaty failed to hold, as the Portuguese refused to abandon their forts and conducted slave raids into Ndongan lands. In the meantime, Mbandi passed away under mysterious circumstances, leading Nzinga to take the throne. After dealing with potential rivals to the throne (including killing her seven-year-old nephew by feigning a marriage with the Imbangala war chief protecting him), she attempted to reassert the treaty she had negotiated with the Portuguese. However, the Portuguese governor Joao Correia de Souza refused to return the slaves they had taken from Ndongo, and instead demanded Ndongo return escaped Portuguese slaves in their land and accept Portuguese vassalage. Furthermore, de Souza took advantage of Nzinga’s unpopularity with Ndongan nobles (being a woman and the child of a concubine) to convince various nobles to become vassals, weakening her power base. In response, Nzinga used messengers to encourage Portuguese slaves to flee to her kingdom, weakening the Portuguese power base.[NEWLINE][NEWLINE]This all came to a head when Hari a Kiluanje, a noble who had broken ties with Nzinga and was himself a descendant of the royal family, received protections from the Portuguese. Nzinga attempted to crush the revolt but failed, and the Portuguese appointed Kiluanje as the king of Ndongo. From here, the Portuguese declared war on Nzinga’s forces in early 1626. Despite early successes, the Portuguese were unable to capture or soundly defeat Nzinga. Meanwhile, Kiluanje died and was replaced as puppet king of Ndongo by Ngola Hari, who was significantly less popular than Kiluanje. Nzinga used this to her advantage, launching a propaganda campaign to win the people of Ndongo back to her side and decrease Ngola Hari’s reputation. However, Nzinga’s forces were still too weak to fight back against the Portuguese at this point, and after a series of defeats that saw her sisters captured, Nzinga was brought down to only 200 soldiers.[NEWLINE][NEWLINE]Nzinga’s fortunes began to turn when she was approached by the Imbangala king Kasanje, who offered to support her in her war effort in exchange for marrying him and giving up her royal regalia. Nzinga accepted, and soon found herself combining her traditional Mbundu culture with that of the warlike Imbangala to mold a powerful new fighting force. Bolstering her population by granting freedom to escaped slaves and rewards to exiled Ndongans who joined her cause, Nzinga began a highly successful guerrilla campaign against the Portuguese army. Nzinga also took the opportunity to conquer the nearby Kingdom of Matamba, establishing a new power base for herself. Nzinga took control of the slave trade in the region, granting her new kingdom immense wealth while taking away from Portuguese profits, but for the next decade the Nzinga and the Portuguese entered a stalemate.[NEWLINE][NEWLINE]This stalemate ended when Nzinga, having conquered northward to cut off Portugal from more interior trade routes, established relations with the Dutch via Kongo. When the Dutch West India Company seized Luanda during the Dutch-Portuguese War, Nzinga quickly dispatched a messenger to offer an alliance, which the Dutch accepted. From here, the Dutch, Kongolese, and Matamban forces worked to nearly drive the forces of the Portuguese out of Angola entirely, with Nzinga reclaiming most of her lost land and briefly making Ndongo the most powerful force in the regional slave trade. This expansionism led to regional conflict with the likes of Kongo and even her former ally Kasanje, but in return her strength and influence grew to the point that the Portuguese considered her their most powerful adversary in Africa.[NEWLINE][NEWLINE]Unfortunately, as Nzinga was held up by her inability to break the fortress of Massangano, the Portuguese were able to retake Luanda from the Dutch, forcing them out of the war effort. At the same time, Kongo became preoccupied with subduing a rebellious vassal, leaving Nzinga alone in her war against the Portuguese once more. This forced Nzinga to abandon many of her gains and focus instead on disrupting Portugal’s ability to push inland, using diplomatic prowess and the threat of her military to expand her influence in the region during the stalemate.[NEWLINE][NEWLINE]As Nzinga aged, she began to focus more on developing her new kingdom (often referred to as Ndongo-Matamba due to its makeup), in particular adopting more Christian traditions via the Capuchin missionaries, who were unaffiliated with the Portuguese. Due to her conversion to Christianity, as well as Portugal’s own struggles back home, peace talks finally succeeded in 1656, allowing the Portuguese to re-open the slave trade in the region and Nzinga to focus on preparing her kingdom for her death. Nzinga spent her final years rebuilding and repopulating Ndongo and especially Matamba, as well as reforming the legal code, reworking the education system, and adopting more European-styled royalist systems of governance as opposed to the meritocratic systems of the Imbangala. [NEWLINE][NEWLINE]Nzinga died of a lung infection in late 1663, at the age of 80, leaving her sister Kambu (aka Barbara) as her heir. She was buried in accordance with both Catholic and her native Mbundu traditions, and ceremonies were held both in Matamba and Luanda. Unfortunately, her goal of leaving behind a stable kingdom was not achieved, as Kambu and her husband Nzinga a Mona (who was head of the military) almost immediately kicked off a series of civil wars that lasted for almost 20 years, but Ndongo-Matamba managed to maintain its independence regardless for another 100 years (and was only de jure a vassal of Portugal for a good 150 years after that) - a fitting legacy for such a stubborn ruler.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_NDONGO_NAME">
+			<Text>Nzinga Mbande</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_NDONGO_SUBTITLE">
+			<Text>Leader of Ndongo-Matamba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_NDONGO_TITLES_1">
+			<Text>Ngola of Ndongo-Matamba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NC_NDONGO_LIVED">
+			<Text>1583 - 1663</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_NC_NDONGO_TEXT">
+			<Text>
+				Praises be upon you, Ngola Ana Nzinga of Ndongo and Matamba! Though you were born into a time of great tribulations for your kingdom, your ingenuity and bold political maneuvering not only allowed you to take the throne of Ndongo for yourself, but also allowed you to position yourself as an equal to the previously-unchecked Portuguese ravaging your lands and stealing your nobles away. When conventional warfare and diplomacy failed, it was your tenacity that kept your nation alive - enlisting the help of the brutal Kasanje, conquering the kingdom of Matamba with your few remaining forces, and continuing a guerrilla campaign from your new base of operations until you had almost reached the gates of Luanda alongside your Dutch and Kongolese allies. And throughout all of this, you never once let your diplomatic skills dull - in the end, your success in re-establishing peace with the Portuguese not as a vassal but as an equal was what allowed your kingdom to survive and thrive even past your own death.
+				[NEWLINE][NEWLINE]Mighty Ngola, the time has come once again for you to prove your mettle. Enemies stand at the gates of your kingdom, ready to conquer your lands and force you to bow. Can you hold the lines and overcome impossible odds once more? Can you forge a network of alliances that will bring your nation to prosperity and your enemies to heel? Can you build a civilization that will stand the test of time?
+			</Text>
+		</Row>
+		<!--Responses-->
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_FIRSTGREETING_1">
+			<Text>Greetings, traveler. If you have come in good faith, please, do make yourself at home. After all, it’s always a pleasure to speak with a fellow ruler.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_DEFEATED_1">
+			<Text>So this is it, then… no matter. Know this, you scoundrel - I will be back.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_ATTACKED_HOSTILE_1">
+			<Text>A bold move. We'll see how long that confidence lasts.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_DEC_FRIENDSHIP_1">
+			<Text>Come, there is no need for us to be enemies. I would love to make a public Declaration of Friendship with someone as powerful and wise as yourself.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_DENOUNCE_1">
+			<Text>Perhaps you should consider a job somewhere outside of diplomacy, preferably something that keeps you far away from me.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_DENOUNCE_FRIEND_1">
+			<Text>I once believed you may have been worthy of my respect. It seems I still have much to learn.[NEWLINE][NEWLINE]([COLOR_WARNING_TEXT]They have publicly denounced us! NOTE: You are not at war.[ENDCOLOR])</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_DOW_GENERIC_1">
+			<Text>I'm afraid I can no longer afford to tolerate your presence.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NC_NDONGO_RESPONSE_TO_BEING_DENOUNCED_1">
+			<Text>Oh, come, now. Have I really done anything so bad?</Text>
+		</Row>
+		<!--Trait-->
+		<Row Tag="TXT_KEY_TRAIT_NC_NDONGO_SHORT">
+			<Text>Glory of the Ngola</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NC_NDONGO">
+			<Text>Gain [ICON_CULTURE] Culture from Allied City-States that you’re the only friend of. Gain [ICON_PRODUCTION] Production towards units from active deals with other civilizations.</Text>
+		</Row>
+		<!--UU Promotions-->
+		<Row Tag="TXT_KEY_PROMOTION_NC_NDONGO_POMBO">
+			<Text>Pombo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NC_NDONGO_POMBO_HELP">
+			<Text>Reduces foreign Influence in friendly city-states when [COLOR_POSITIVE_TEXT]starting its turn in the city-state's territory[ENDCOLOR].</Text>
+		</Row>
+		<!--UB Promotions-->
+		<Row Tag="TXT_KEY_PROMOTION_NC_NDONGO_KILOMBO_MARKER">
+			<Text>Kilombo Dweller</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NC_NDONGO_KILOMBO_MARKER_HELP">
+			<Text>Marks units built in a city with a Kilombo.</Text>
+		</Row>
+		<!--Jungle Tracker-->
+		<Row Tag="TXT_KEY_PROMOTION_NC_NDONGO_DOUBLE_MOVES">
+			<Text>Jungle Tracker</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NC_NDONGO_DOUBLE_MOVES_HELP">
+			<Text>Double Movement on Jungle tiles.</Text>
+		</Row>
+		<!--UB-->
+		<Row Tag="TXT_KEY_BUILDING_NC_NDONGO_KILOMBO">
+			<Text>Kilombo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_NDONGO_KILOMBO_HELP">
+			<Text>Replaces the Barracks. Units killed or disbanded in a city with a Kilombo speed up the production of the city’s current project based on their XP earned from combat. Units trained in a city with a Kilombo begin with Cover I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_NDONGO_KILOMBO_STRATEGY">
+			<Text>The Kilombo is Ndongo-Matamba’s unique Barracks replacement. Aside from the building’s standard bonuses, a Kilombo also increases the city’s production whenever a unit is killed or disbanded, based on its XP earned from combat. Prioritize building Kilombos on your front line, where your slain units can be used to regrow your army and keep the fight going - and once the threat has passed, disband your troops to pump out buildings or more advanced units at lightning-fast speeds.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NC_NDONGO_KILOMBO_TEXT">
+			<Text>A Kilombo is a type of war camp used in Kimbundu society. Perhaps the most famous kilombo was the one which Nzinga established in Matamba during her war with the Portuguese, which eventually reached a population of around 80,000 people, including her own soldiers, allied soldiers, mercenaries, escaped slaves, and non-combatants. In Brazil, communities of runaway slaves or maroons used the term “quilombo” (along with “mocambo”, referring to a smaller type of war camp) to refer to their settlements.</Text>
+		</Row>
+		<!--UU-->
+		<Row Tag="TXT_KEY_UNIT_NC_NDONGO_POMBO">
+			<Text>Pombo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_NDONGO_POMBO_HELP">
+			<Text>Replaces the Knight. Weaker, but doesn’t require Horses and deals extra damage to units not at full health. Ignores terrain penalty from Jungle. Generates Influence with City-States while in their borders.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_NDONGO_POMBO_STRATEGY">
+			<Text>The Pombo is the unique Knight replacement for Ndongo-Matamba. Since it doesn’t require Horses and can use defensive terrain bonuses, it’s ideal for outmaneuvering foes in rough terrain. What’s more, while the Pombo is weaker, it deals extra damage to damaged enemy units, making them perfect for chasing down and finishing off foes. Use the Pombo to break up and harass enemy forces approaching your cities during war time, and use their ability to generate influence with city-states to keep them under your thumb when you don’t need to fight.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NC_NDONGO_POMBO_TEXT">
+			<Text>Pombo were special troops, prized for their running speed, used throughout Angola both by and against Nzinga. As the Congo was unsuitable for horses, cavalry never developed in the region; instead, the pombo became a standard feature of Angolan militaries. In addition to performing reconnaissance, the pombo would also launch skirmishes and pursue enemy soldiers as they fled the battlefield. While they certainly weren’t as fast as a horse nor as capable of breaking through infantry lines, they were still highly valuable for their mobility and persistence - in two famous cases, Portuguese-allied pombo chased Nzinga for several days after her defeat at the battles of Cavanga and the Kindonga Islands.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>
